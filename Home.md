@@ -17,7 +17,7 @@ Then add in the dependency to your dependencies block:
 **Forge:**
 ```groovy
 dependencies {
-	implementation fg.deobf("net.tslat.effectslib:TslatEffectsLib-forge-${project.minecraft_version}:${project.tes_version}")
+	implementation fg.deobf("net.tslat.effectslib:TslatEffectsLib-forge-${project.minecraft_version}:${project.tel_version}")
 	// Example: implementation fg.deobf("net.tslat.effectslib:TslatEffectsLib-forge-1.19.3:1.0.2")
 }
 ```
@@ -25,7 +25,7 @@ dependencies {
 **Fabric/Quilt:**
 ```groovy
 dependencies {
-	modImplementation "net.tslat.effectslib:TslatEffectsLib-fabric-${project.minecraft_version}:${project.tes_version}"
+	modImplementation "net.tslat.effectslib:TslatEffectsLib-fabric-${project.minecraft_version}:${project.tel_version}"
 	// Example: modImplementation "net.tslat.effectslib:TslatEffectsLib-fabric-1.19.3-1.0.2"
 }
 ```
