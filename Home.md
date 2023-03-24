@@ -8,7 +8,7 @@ First we'll need to add in the maven repo and dependency to the build.gradle fil
 repositories {
 	maven {
 		name = "TslatEffectsLib (TEL) Maven Repo"
-		url = "https://repo.repsy.io/mvn/tslat/tslateffectslib"
+		url = "https://dl.cloudsmith.io/public/tslat/tel/maven/"
 	}
 }
 ```
@@ -18,7 +18,7 @@ Then add in the dependency to your dependencies block:
 ```groovy
 dependencies {
 	implementation fg.deobf("net.tslat.effectslib:TslatEffectsLib-forge-${project.minecraft_version}:${project.tel_version}")
-	// Example: implementation fg.deobf("net.tslat.effectslib:TslatEffectsLib-forge-1.19.3:1.0.2")
+	// Example: implementation fg.deobf("net.tslat.effectslib:TslatEffectsLib-forge-1.19.3:1.5")
 }
 ```
 
@@ -26,7 +26,7 @@ dependencies {
 ```groovy
 dependencies {
 	modImplementation "net.tslat.effectslib:TslatEffectsLib-fabric-${project.minecraft_version}:${project.tel_version}"
-	// Example: modImplementation "net.tslat.effectslib:TslatEffectsLib-fabric-1.19.3:1.0.2"
+	// Example: modImplementation "net.tslat.effectslib:TslatEffectsLib-fabric-1.19.3:1.5"
 }
 ```
 
